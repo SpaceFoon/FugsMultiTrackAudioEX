@@ -250,6 +250,10 @@ Command syntax and `contents.fugsAudio` save data are unchanged.
 
 ---
 
+## Support development
+
+This plugin is open source. If it saves you time, you can support ongoing work through [GitHub Sponsors](https://github.com/sponsors/SpaceFoon).
+
 ## License
 
 GPL-3.0 — see [`LICENSE`](LICENSE).
