@@ -1,6 +1,6 @@
 /**
  * Original audio for the Sound Garden demo, synthesized from code (no samples, no third-party
- * material). GPL-3.0 like the rest of the repo.
+ * material). MIT like the rest of the repo.
  *
  * Every sound is deterministic (seeded noise), so re-running the build produces the same audio.
  * Output is mono 44.1 kHz Float32; tools/build-assets.js encodes it to .ogg (and .m4a for MV).

@@ -2,7 +2,7 @@
  * Original pixel art for the Sound Garden demo, drawn from code: one ground sheet (A5), one
  * decoration sheet (B), a sheet of villagers and a sheet of animated props. Same 48 px grid and
  * sheet layouts as RPG Maker MV/MZ, so the files drop straight into img/tilesets and
- * img/characters. Everything is GPL-3.0 like the rest of the repo.
+ * img/characters. Everything is MIT like the rest of the repo.
  */
 "use strict";
 
