@@ -68,4 +68,4 @@ docker run --rm -v "$PWD:/repo" fugs-demo
 
 ## License
 
-GPL-3.0, like the rest of the repository.
+MIT, like the rest of the repository.
