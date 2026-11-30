@@ -1,6 +1,6 @@
 # itch.io page text: license and AI disclosure
 
-Wording for the itch.io page of Fugs MultiTrack Audio EX. Paste these blocks into the page description at the position marked "LICENCE + AI DISCLOSURE", after the "Downloads and demo" section. Keep in step with the repo LICENSE and README.
+Wording for the itch.io page of Fugs MultiTrack Audio EX. Paste these blocks into the page description after the "Downloads and demo" section. Keep in step with the repo LICENSE and README.
 
 ## License
 
